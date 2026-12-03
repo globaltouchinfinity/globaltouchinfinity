@@ -1,16 +1,29 @@
-## Hi there 👋
+# Tahanoon Ahmed Tanoon
 
-<!--
-**tahanunofficialstory/tahanunofficialstory** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android App Developer | Java & Kotlin | Founder, Global Touch Infinity
 
-Here are some ideas to get you started:
+## About
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building Android apps and games since 2021 from Mymensingh, Bangladesh.
+
+## Currently building
+
+- Panda Reflex Tap Speed
+- Habit Shield Pro
+- TakaKotha
+- Mymensingh Health
+- Bazar Dor
+- Rooftop Parkour
+- Gravity Flip Runner
+- Spike Fight
+- Balloon Pop Race
+- Arrow Blast
+
+## Tech
+
+Java · Kotlin · Android Studio · Firebase
+
+## Connect
+
+- Facebook: https://www.facebook.com/globaltouchinfinity
+- LinkedIn: https://www.linkedin.com/in/tahanoon-ahmed-tanoon-495196311/
